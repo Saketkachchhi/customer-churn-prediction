@@ -1,0 +1,32 @@
+# Raw data — too large for Git (28 GB)
+raw_data/
+
+# Processed outputs — reproducible from raw data
+processed_data/
+
+# DuckDB temp working directory
+duckdb_temp/
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# macOS metadata
+.DS_Store
+.AppleDouble
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Intermediate DuckDB database file
+*.db
